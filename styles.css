@@ -24,13 +24,13 @@
     
     @media (max-width: 600px) {
       .media-query-box {
-        background-color: lightcoral;
+        background-color: lightgreen;
       }
     }
     
     @media (min-width: 601px) {
       .media-query-box {
-        background-color: lightblue;
+        background-color: lightred;
       }
     }
     .responsive-nav .nav-list {
